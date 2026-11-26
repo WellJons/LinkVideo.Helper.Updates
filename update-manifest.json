@@ -1,8 +1,8 @@
 {
-  "version": "3.0.27",
-  "download_url": "https://github.com/WellJons/LinkVideo.Helper.Updates/releases/download/v3.0.27/LinkVideo.Helper_Setup.exe",
-  "sha256": "78bf91a75b4ccdbde327da7ccb1fc57c10816dd6b4fc9db3fd15dc1bea322b7a",
-  "notes": "Доступна версия LinkVideo.Helper 3.0.27.",
+  "version": "3.0.28",
+  "download_url": "https://github.com/WellJons/LinkVideo.Helper.Updates/releases/download/v3.0.28/LinkVideo.Helper_Setup.exe",
+  "sha256": "46362c8926c647efdb4aa45239fd072896e1134f5823afec6b8ec64aefc9676a",
+  "notes": "Доступна версия LinkVideo.Helper 3.0.28.",
   "mandatory": false,
   "patches": {}
 }
